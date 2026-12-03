@@ -278,3 +278,4 @@ Built for **Front End Engineering-II (`25CSE0203`)** · **Chitkara University In
 - **Rhythm Uppal** *(Team Lead)* — React SPA Architecture, StrictMode Quiz Engine & Fisher-Yates / Mulberry32 Shuffler
 - **Heemanshu Singh** — Interactive Challenge Modes (`Find the Bug`, `Drag & Drop`, `Speed T/F`), Pure-JS QR Codec & Dark Forest Theme
 - **Pehoo Angrish** — Responsive Grid/Table System, Real-Data 3D Medal Leaderboard, Custom Question Studio & Verified Certificates
+
