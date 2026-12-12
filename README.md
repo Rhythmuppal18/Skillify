@@ -283,9 +283,11 @@ npm run preview
 | Guide | Topics Covered |
 | :--- | :--- |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contributor rules, adding questions, and onboarding new CSE subject modules |
+| [Accessibility Guidelines](docs/ACCESSIBILITY_GUIDELINES.md) | Keyboard, focus, forms, contrast, motion, and accessibility review checklist |
 | [Development Setup](docs/DEVELOPMENT_SETUP.md) | Prerequisites, npm scripts, `vite.config.js`, `StrictMode`, and static hosting |
 | [Context & Utils API](docs/CONTEXT_AND_UTILS_API.md) | `useSkillify()` hooks/methods and pure utility exports (`shuffle`, `qrChallenge`, `audioSynth`, `quizEval`) |
 | [Question Bank & Studio Schema](docs/QUESTION_BANK_AND_STUDIO_SCHEMA.md) | Built-in `QUIZ_DATA` / `INTERACTIVE_DATA` structures and Studio JSON import validation |
+| [Question Writing Guide](docs/QUESTION_WRITING_GUIDE.md) | Learning goals, clear answers, useful explanations, and question review checklist |
 | [URL Routing & Config](docs/URL_ROUTING_AND_CONFIG.md) | Hash routes (`#/`–`#/register`), `?c=`/`?mode=`/`?pick=` deep links, and zero-`.env` setup |
 | [User Workflows](docs/USER_WORKFLOWS.md) | 4-stage Quiz Arena flow, 1v1 Ghost Duels, hotkeys, Leaderboard ranking & certificates |
 | [Data Privacy & Storage](docs/DATA_PRIVACY_AND_STORAGE.md) | Payload schemas, `30`/`20` caps, `quizze_*` fallbacks, and local credential notes |
