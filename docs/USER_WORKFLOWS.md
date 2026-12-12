@@ -66,3 +66,10 @@ There are two ways to start a Ghost Duel (`GhostChallengePanel` + `ChallengeModa
 
 - **Question Studio (`#/studio`):** Create 4-option MCQs targeting any of the 5 CSE subjects, filter saved items by subject tag, export `skillify-custom-questions.json`, import `.json` question arrays, or clear the custom bank.
 - **Contact (`#/contact`):** Validates `name`, email format, `subject`, and `message`, then saves entries asynchronously (`500ms` delay) to the **Your Sent Inquiries** inbox below the form with individual **Delete** and **Clear Inbox** actions.
+
+## 5. Registration, Sign-In & Session
+
+- **Register (`#/register`):** Creates a local demo profile and signs the user in.
+- **Sign in (`#/login`):** Selecting **Remember me** keeps the active session in browser storage across visits; leaving it unchecked keeps the session in the current tab session.
+- **Sign out:** Clears the active session but does not remove the registered profile or quiz history.
+- Authentication and profile data are stored in the browser, not a server. See [Data Privacy & Storage](./DATA_PRIVACY_AND_STORAGE.md) before using personal credentials.
