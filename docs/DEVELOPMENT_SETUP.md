@@ -22,7 +22,7 @@ Clone the repository and install development and React dependencies:
 ```bash
 git clone https://github.com/Rhythmuppal18/Skillify.git
 cd Skillify
-npm install
+npm ci
 ```
 
 On Windows, the equivalent commands in PowerShell are:
@@ -30,11 +30,13 @@ On Windows, the equivalent commands in PowerShell are:
 ```powershell
 git clone https://github.com/Rhythmuppal18/Skillify.git
 Set-Location .\Skillify
-npm install
+npm ci
 npm run dev
 ```
 
 The development server opens the app in your default browser at `http://localhost:3000`.
+
+Use `npm ci` for a clean install from `package-lock.json`; it replaces the existing `node_modules` folder and does not update the lockfile. Use `npm install` when intentionally adding or updating dependencies so the lockfile can be updated.
 
 Dependencies declared in `package.json`:
 
