@@ -73,6 +73,7 @@ To preserve continuity with earlier project builds, `index.html` and `SkillifyCo
 ## Privacy & Security Considerations
 
 - **Zero external transmission of user data:** Quiz attempts, custom questions, user profiles, and contact inquiries never leave the browser.
+- **Browser- and origin-specific storage:** Web Storage is isolated by browser profile and origin (scheme, hostname, and port). For example, `http://localhost:3000` and `http://localhost:4173` have separate data, as do private browsing sessions and other browsers. Data does not sync automatically between them.
 - **Local demonstration authentication:** `skillify_users` and `currentUser` store `{ name, email, password }` as plain JSON in Web Storage with no backend hashing or token server. **Do not reuse personal or production passwords** when creating a local Skillify profile.
 - **Resilient JSON parsing:** `safeReadJson()` wraps `JSON.parse` in `try/catch` so malformed manual edits in DevTools fall back cleanly instead of crashing the React tree.
 - **Resetting all local data:** Use the in-app **Clear History**, **Clear** (Studio), and **Clear Inbox** (Contact) buttons, or clear site storage for the origin in your browser DevTools.
