@@ -52,6 +52,12 @@ Assuming local dev at `http://localhost:3000/`:
   http://localhost:3000/?c=eyJ2IjozLCJzIjoiZnJvbnRlbmQiLCJtIjoic3RhbmRhcmQiLCJzZWVkIjo0ODIxOTMsIm4iOiJHdWVzdCBDYW5kaWRhdGUiLCJjIjowLCJ0IjoxMCwidG0iOjk5OSwiaGFzU2NvcmUiOmZhbHNlfQ#/quiz
   ```
 
+For a GitHub Pages project site deployed under `/Skillify/`, use the project path before the query string (replace `<username>` with the hosting account):
+
+```text
+https://<username>.github.io/Skillify/?mode=find_bug&pick=dbms#/quiz
+```
+
 ---
 
 ## Runtime Configuration & Environment Variables
