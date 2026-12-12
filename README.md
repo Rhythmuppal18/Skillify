@@ -219,8 +219,15 @@ Skillify/
     │   └── skillify.css              # Design tokens, hover motion, boot splash & breakpoints
     ├── context/
     │   └── SkillifyContext.jsx       # Global Context provider (prefs, Promises, CRUD, modals)
+    ├── assets/
+    │   ├── frontend-badge.svg        # Subject vector emblem for Frontend Engineering
+    │   ├── dbms-badge.svg            # Subject vector emblem for DBMS & SQL
+    │   ├── java-badge.svg            # Subject vector emblem for Java
+    │   ├── cprog-badge.svg           # Subject vector emblem for C Programming
+    │   └── os-badge.svg              # Subject vector emblem for Operating Systems
     ├── data/
-    │   └── questionBank.js           # Mode metadata, 5 CSE quiz banks & 4 interactive pools
+    │   ├── questionBank.js           # Mode metadata, 5 CSE quiz banks & 4 interactive pools
+    │   └── subjectImages.js          # Array of module artwork rendered via .map() <img> tags
     ├── utils/
     │   ├── shuffle.js                # Unseeded Fisher-Yates & mulberry32 seeded PRNG
     │   ├── qrChallenge.js            # Base64URL codec & ISO/IEC 18004 GF(2^8) QR matrix builder

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { QUIZ_DATA, INTERACTIVE_DATA, MODE_META } from '../data/questionBank.js';
+import { SUBJECT_IMAGE_MAP } from '../data/subjectImages.js';
 import { useSkillify } from '../context/SkillifyContext.jsx';
 import { shuffleArraySeeded } from '../utils/shuffle.js';
 import { evaluateQuestionAnswer, formatAnswerComparison, buildCertVerifyId, simulateDelay } from '../utils/quizEval.js';
@@ -341,12 +342,25 @@ export default function QuizArenaPage({ launchIntent, onConsumeIntent, onNavigat
                   const customCount = ['standard', 'ai_duel', 'ghost_duel'].includes(gameMode)
                     ? customQuestions.filter((c) => c.subject === key).length
                     : 0;
+                  const imgEntry = SUBJECT_IMAGE_MAP[key];
                   return (
                     <article key={key} className="subject-card" style={{ '--card-color': cat.color }}>
-                      <span className="file">
-                        {key.toUpperCase()}
-                        {customCount > 0 ? ` · +${customCount} CUSTOM` : ''}
-                      </span>
+                      <div className="subject-card-top">
+                        <span className="file">
+                          {key.toUpperCase()}
+                          {customCount > 0 ? ` · +${customCount} CUSTOM` : ''}
+                        </span>
+                        {imgEntry && (
+                          <img
+                            src={imgEntry.image}
+                            alt={imgEntry.alt}
+                            className="subject-card-img"
+                            width="44"
+                            height="44"
+                            loading="lazy"
+                          />
+                        )}
+                      </div>
                       <h3>{cat.title}</h3>
                       <p>{cat.desc}</p>
                       <div className="card-meta">

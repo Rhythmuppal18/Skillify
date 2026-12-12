@@ -1,5 +1,6 @@
 import React from 'react';
 import { QUIZ_DATA } from '../data/questionBank.js';
+import { SUBJECT_IMAGES } from '../data/subjectImages.js';
 import MotionCard from '../components/MotionCard.jsx';
 
 export default function AboutPage() {
@@ -51,17 +52,24 @@ export default function AboutPage() {
           </div>
 
           <div className="categories-grid">
-            {Object.entries(QUIZ_DATA).map(([key, cat], idx) => (
-              <article key={key} className="subject-card" style={{ '--card-color': cat.color }}>
-                <span className="file">MODULE 0{idx + 1}</span>
-                <h3>{cat.title}</h3>
-                <p>{cat.desc}</p>
-                <div className="card-meta">
-                  <span>{cat.questions.length} Core Questions</span>
-                  <span>20s Timer</span>
-                </div>
-              </article>
-            ))}
+            {SUBJECT_IMAGES.map(({ key, image, alt }, idx) => {
+              const cat = QUIZ_DATA[key];
+              if (!cat) return null;
+              return (
+                <article key={key} className="subject-card" style={{ '--card-color': cat.color }}>
+                  <div className="subject-card-top">
+                    <span className="file">MODULE 0{idx + 1}</span>
+                    <img src={image} alt={alt} className="subject-card-img" width="44" height="44" loading="lazy" />
+                  </div>
+                  <h3>{cat.title}</h3>
+                  <p>{cat.desc}</p>
+                  <div className="card-meta">
+                    <span>{cat.questions.length} Core Questions</span>
+                    <span>20s Timer</span>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         </section>
 

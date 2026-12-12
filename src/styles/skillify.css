@@ -668,6 +668,33 @@ html.dark-theme .btn-primary {
   margin-bottom: 10px;
   display: block;
 }
+
+.subject-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.subject-card-top .file {
+  margin-bottom: 0;
+}
+
+.subject-card-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1.5px solid var(--rule);
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.subject-card:hover .subject-card-img {
+  transform: scale(1.08) rotate(-2deg);
+  border-color: var(--card-color, var(--accent));
+}
 .subject-card h3 { font-size: 17px; margin-bottom: 8px; }
 .subject-card p { font-size: 13.5px; color: var(--ink-soft); margin-bottom: 16px; flex: 1; }
 

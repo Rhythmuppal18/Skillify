@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { QUIZ_DATA } from '../data/questionBank.js';
+import { SUBJECT_IMAGES } from '../data/subjectImages.js';
 import { useSkillify } from '../context/SkillifyContext.jsx';
 import MotionCard from '../components/MotionCard.jsx';
 
@@ -208,14 +209,19 @@ export default function HomePage({ onNavigate, onLaunchQuiz }) {
           </div>
 
           <div className="categories-grid">
-            {Object.entries(QUIZ_DATA).map(([key, cat]) => {
+            {SUBJECT_IMAGES.map(({ key, image, alt }) => {
+              const cat = QUIZ_DATA[key];
+              if (!cat) return null;
               const extra = customQuestions.filter((q) => q.subject === key).length;
               return (
                 <article key={key} className="subject-card" style={{ '--card-color': cat.color }}>
-                  <span className="file">
-                    {cat.shortTag}
-                    {extra > 0 ? ` · +${extra} CUSTOM` : ''}
-                  </span>
+                  <div className="subject-card-top">
+                    <span className="file">
+                      {cat.shortTag}
+                      {extra > 0 ? ` · +${extra} CUSTOM` : ''}
+                    </span>
+                    <img src={image} alt={alt} className="subject-card-img" width="44" height="44" loading="lazy" />
+                  </div>
                   <h3>{cat.title}</h3>
                   <p>{cat.desc}</p>
                   <div className="card-meta">
