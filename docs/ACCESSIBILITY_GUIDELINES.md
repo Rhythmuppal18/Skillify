@@ -24,11 +24,19 @@ Use this checklist when adding or reviewing user-facing content and interface ch
 - Respect reduced-motion preferences and avoid motion that is unnecessary to understand an interaction.
 - Check that focus indicators, validation states, and selected states remain distinguishable.
 
+## Quick Screen-Reader Pass
+
+1. Use a screen reader available on your platform, such as Narrator on Windows or VoiceOver on macOS.
+2. Navigate a representative flow by headings and controls. Confirm controls announce a useful name and role, and that expanded or selected states are communicated.
+3. Trigger a form error or quiz feedback and confirm the update is announced.
+4. Open and close a menu or dialog; check that focus moves sensibly and returns to the trigger when it closes.
+
 ## Before Submitting
 
 - [ ] Complete the relevant flow using only a keyboard.
 - [ ] Check focus order and visible focus indicators.
 - [ ] Verify labels, instructions, and errors are understandable without relying on color.
-- [ ] At 200% zoom, confirm content remains usable; with a screen reader, verify controls have clear names and important state or validation updates are announced.
+- [ ] At 200% zoom, confirm content remains usable.
+- [ ] Complete the Quick Screen-Reader Pass on a representative flow.
 - [ ] Review both themes and a narrow viewport.
 - [ ] Check reduced-motion behavior for animated interactions.
