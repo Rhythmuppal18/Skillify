@@ -81,30 +81,17 @@ export default function AboutPage() {
               Developed at Chitkara University Institute of Engineering &amp; Technology (CUIET) using React 18, semantic HTML5, responsive CSS3, Promises, Web Storage, and HTML5 Canvas.
             </p>
             <div className="categories-grid">
-              <div className="kpi-pill" style={{ textAlign: 'left', padding: '18px' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 800, fontSize: '15px', color: 'var(--accent)' }}>
-                  Rhythm Uppal (Team Lead)
+              {[
+                { name: 'Rhythm Uppal (Team Lead)', color: 'var(--accent)' },
+                { name: 'Heemanshu Singh', color: 'var(--c)' },
+                { name: 'Pehoo Angrish', color: 'var(--web)' }
+              ].map((member) => (
+                <div key={member.name} className="kpi-pill" style={{ textAlign: 'center', padding: '20px 18px' }}>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 800, fontSize: '15px', color: member.color }}>
+                    {member.name}
+                  </div>
                 </div>
-                <div style={{ fontSize: '13px', color: 'var(--ink-soft)' }}>
-                  React Architecture, Quiz State Engine &amp; Fisher-Yates Shuffler
-                </div>
-              </div>
-              <div className="kpi-pill" style={{ textAlign: 'left', padding: '18px' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 800, fontSize: '15px', color: 'var(--c)' }}>
-                  Heemanshu Singh
-                </div>
-                <div style={{ fontSize: '13px', color: 'var(--ink-soft)' }}>
-                  Interactive Game Modes, QR Challenge Codec &amp; Dark Theme Engine
-                </div>
-              </div>
-              <div className="kpi-pill" style={{ textAlign: 'left', padding: '18px' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 800, fontSize: '15px', color: 'var(--web)' }}>
-                  Pehoo Angrish
-                </div>
-                <div style={{ fontSize: '13px', color: 'var(--ink-soft)' }}>
-                  UI/UX Responsive Design, Live 3D Medal Leaderboard &amp; Certificates
-                </div>
-              </div>
+              ))}
             </div>
           </MotionCard>
         </section>
