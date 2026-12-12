@@ -16,7 +16,7 @@
   <strong>A responsive, component-driven React 18 SPA for evaluating Computer Science fundamentals across 7 interactive game modes—featuring a zero-library ISO/IEC 18004 QR Ghost Duel engine, deterministic seeded shuffling, a Promise-powered CyberBot AI opponent, Custom Question Studio, Topic Mastery Analytics, and a real-attempts-only Leaderboard.</strong>
 </p>
 
-[Overview](#-overview--phase-evolution) · [Architecture](#-system-architecture) · [How It Works](#-how-core-systems-work-under-the-hood) · [Game Modes](#-7-challenge-modes--question-studio) · [Responsive System](#-design-tokens--responsive-breakpoints) · [Storage Schema](#-browser-storage-schema) · [Run Locally](#-quick-start)
+[Overview](#-overview--phase-evolution) · [Architecture](#-system-architecture) · [How It Works](#-how-core-systems-work-under-the-hood) · [Game Modes](#-7-challenge-modes--question-studio) · [Responsive System](#-design-tokens--responsive-breakpoints) · [Storage Schema](#-browser-storage-schema) · [Run Locally](#-quick-start) · [Docs](#-documentation-guides)
 
 </div>
 
@@ -275,6 +275,22 @@ npm run preview
 
 > [!TIP]
 > `vite.config.js` configures `base: './'` cleanly so the compiled `dist/` bundle works out of the box on root domains, subpaths, or GitHub Pages without broken relative asset URLs.
+
+---
+
+## 📚 Documentation Guides
+
+| Guide | Topics Covered |
+| :--- | :--- |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contributor rules, adding questions, and onboarding new CSE subject modules |
+| [Development Setup](docs/DEVELOPMENT_SETUP.md) | Prerequisites, npm scripts, `vite.config.js`, `StrictMode`, and static hosting |
+| [Context & Utils API](docs/CONTEXT_AND_UTILS_API.md) | `useSkillify()` hooks/methods and pure utility exports (`shuffle`, `qrChallenge`, `audioSynth`, `quizEval`) |
+| [Question Bank & Studio Schema](docs/QUESTION_BANK_AND_STUDIO_SCHEMA.md) | Built-in `QUIZ_DATA` / `INTERACTIVE_DATA` structures and Studio JSON import validation |
+| [URL Routing & Config](docs/URL_ROUTING_AND_CONFIG.md) | Hash routes (`#/`–`#/register`), `?c=`/`?mode=`/`?pick=` deep links, and zero-`.env` setup |
+| [User Workflows](docs/USER_WORKFLOWS.md) | 4-stage Quiz Arena flow, 1v1 Ghost Duels, hotkeys, Leaderboard ranking & certificates |
+| [Data Privacy & Storage](docs/DATA_PRIVACY_AND_STORAGE.md) | Payload schemas, `30`/`20` caps, `quizze_*` fallbacks, and local credential notes |
+| [Troubleshooting](docs/TROUBLESHOOTING.md) | Fixes for `file://` CORS, port `3000` conflicts, Web Audio, QR limits & JSON imports |
+| [Architecture Deep Dive](docs/ARCHITECTURE_DEEP_DIVE.md) | Component hierarchy, `launchIntent` flow, DOM classes, canvas & print CSS internals |
 
 ---
 
