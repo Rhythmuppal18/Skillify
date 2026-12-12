@@ -16,6 +16,18 @@ Use this guide when adding or reviewing questions for Skillify. It focuses on in
 - For code or query questions, check syntax and make sure the displayed snippet supports the intended answer.
 - If a question depends on a language version, environment, or convention, state that context.
 
+For example, “Which sorting algorithm is fastest?” is ambiguous because the answer depends on the input and constraints. A clearer question states the criterion:
+
+> Which of these algorithms guarantees `O(n log n)` worst-case time when sorting an array?
+> - Merge sort
+> - Insertion sort
+> - Bubble sort
+> - Selection sort
+>
+> **Correct answer:** Merge sort
+>
+> **Explanation:** Merge sort guarantees `O(n log n)` time in the worst case; the other listed algorithms have quadratic worst-case time.
+
 ## Write Useful Choices and Explanations
 
 - Make incorrect choices plausible misconceptions, not jokes or obviously unrelated answers.
