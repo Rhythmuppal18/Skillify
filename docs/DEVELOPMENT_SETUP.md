@@ -25,6 +25,17 @@ cd Skillify
 npm install
 ```
 
+On Windows, the equivalent commands in PowerShell are:
+
+```powershell
+git clone https://github.com/Rhythmuppal18/Skillify.git
+Set-Location .\Skillify
+npm install
+npm run dev
+```
+
+The development server opens the app in your default browser at `http://localhost:3000`.
+
 Dependencies declared in `package.json`:
 
 | Package | Type | Version |
