@@ -29,5 +29,6 @@ Use this checklist when adding or reviewing user-facing content and interface ch
 - [ ] Complete the relevant flow using only a keyboard.
 - [ ] Check focus order and visible focus indicators.
 - [ ] Verify labels, instructions, and errors are understandable without relying on color.
+- [ ] At 200% zoom, confirm content remains usable; with a screen reader, verify controls have clear names and important state or validation updates are announced.
 - [ ] Review both themes and a narrow viewport.
 - [ ] Check reduced-motion behavior for animated interactions.
