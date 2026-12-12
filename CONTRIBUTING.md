@@ -20,9 +20,14 @@ Before modifying code or content, keep these invariants in mind:
 ## Contribution Workflow
 
 1. Sync your local `main` branch with `origin/main` before starting work.
-2. Keep each change focused on a single concern (one feature, bug fix, question batch, or documentation update per commit).
-3. Follow the repository's existing Conventional Commit prefixes (`feat:`, `fix:`, `docs:`, `style:`, `chore:`).
-4. Verify your changes locally with `npm run dev` and `npm run build` before committing or pushing.
+2. Create a short, descriptive branch from `main`, using a prefix that matches the work (for example, `docs/question-writing-guide` or `fix/quiz-timer`).
+3. Keep each change focused on a single concern (one feature, bug fix, question batch, or documentation update per commit).
+4. Follow the repository's existing Conventional Commit prefixes (`feat:`, `fix:`, `docs:`, `style:`, `chore:`). Examples:
+   - `docs: clarify contribution workflow`
+   - `fix: handle empty quiz sessions`
+   - `feat: add networking question module`
+5. Before opening a pull request, summarize the purpose and user-visible impact, link any related issue, and list the checks you ran. Include screenshots for UI changes when they help reviewers.
+6. Verify your changes locally with `npm run dev` and `npm run build` before committing or pushing. For documentation-only changes, review the rendered Markdown and confirm links are valid.
 
 ---
 
